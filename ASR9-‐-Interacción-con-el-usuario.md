@@ -2,7 +2,7 @@
 
 **Cuando** un cliente llama al call center e ingresa su número de identificación,
 
-**Dado que** el sistema ABCall necesita ofrecer una experiencia de usuario personalizada y eficiente,
+**Dado que** se necesita ofrecer una experiencia de usuario personalizada y eficiente,
 
 **Quiero** que el sistema cargue y muestre una vista integral del usuario, que incluya sus productos y servicios, historial de llamadas, incidentes abiertos, interacciones en redes sociales y un indicador de su importancia,
 
