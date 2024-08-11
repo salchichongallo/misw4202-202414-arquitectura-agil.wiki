@@ -1,6 +1,6 @@
 **Como** usuario,
 
-**Cuando **interactúo con el chatbot para resolver dudas o realizar solicitudes,
+**Cuando ** interactúo con el chatbot para resolver dudas o realizar solicitudes,
 
 **Dado que** necesito respuestas rápidas y precisas sin intervención humana,
 
