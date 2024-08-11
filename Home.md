@@ -5,9 +5,9 @@ Haga clic sobre una de las historias a continuación para conocer su detalle:
 1. [ASR1 - Identificar el tipo de usuario](https://github.com/salchichongallo/misw4202-202414-arquitectura-agil/wiki/ASR1-%E2%80%90-Identificar-el-tipo-de-usuario)
 2. [ASR2 - Ver detalle de facturación](https://github.com/salchichongallo/misw4202-202414-arquitectura-agil/wiki/ASR2-%E2%80%90-Ver-detalle-de-facturaci%C3%B3n)
 3. [ASR3 - Solicitar informe](https://github.com/salchichongallo/misw4202-202414-arquitectura-agil/wiki/ASR3-%E2%80%90-Solicitar-informe)
-4. [Julián - Nombre de historia de usuario 4](https://google.com)
-5. [Julián - Nombre de historia de usuario 5](https://google.com)
-6. [Julián - Nombre de historia de usuario 6](https://google.com)
+4. [Julián - Nombre de historia de usuario 4](Tiempo-Respuesta-Llamadas)
+5. [Julián - Nombre de historia de usuario 5](Generacion-Reportes-Actividad)
+6. [Julián - Nombre de historia de usuario 6](Autenticacion-Segura)
 
 7. [ASR7 - Procesamiento automático de PQRs](https://github.com/salchichongallo/misw4202-202414-arquitectura-agil/wiki/ASR7-%E2%80%90-Procesamiento-autom%C3%A1tico-de-PQRs)
 8. [ASR8 - Búsqueda rápida de audios y videos de llamadas](https://github.com/salchichongallo/misw4202-202414-arquitectura-agil/wiki/ASR8-%E2%80%90-B%C3%BAsqueda-r%C3%A1pida-de-audios-y-videos-de-llamadas)
