@@ -1,5 +1,5 @@
 
-**Como** usuario del sistema,
+**Como** sistema,
 
 **Cuando** se reciba una PQR basada en un correo electrónico,
 
