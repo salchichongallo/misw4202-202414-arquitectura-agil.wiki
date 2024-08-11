@@ -1,4 +1,4 @@
-**Como** usuario de ABCall,
+**Como** usuario,
 
 **Cuando** necesito actualizar mis datos personales o modificar mis preferencias de comunicación,
 
