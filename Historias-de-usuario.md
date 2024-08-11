@@ -1,5 +1,3 @@
 # Historias de usuario de arquitectura
 
-| Código | Nombre | Link |
-| ------ | ------ | ---- |
-| ...    | ...    | ...  |
+1. [Nombre de historia de usuario](https://google.com)
