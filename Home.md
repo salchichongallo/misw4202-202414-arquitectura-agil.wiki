@@ -5,7 +5,7 @@ Haga clic sobre una de las historias a continuación para conocer su detalle:
 1. [ASR1 - Identificar el tipo de usuario](https://github.com/salchichongallo/misw4202-202414-arquitectura-agil/wiki/ASR1-%E2%80%90-Identificar-el-tipo-de-usuario)
 2. [ASR2 - Ver detalle de facturación](https://github.com/salchichongallo/misw4202-202414-arquitectura-agil/wiki/ASR2-%E2%80%90-Ver-detalle-de-facturaci%C3%B3n)
 3. [ASR3 - Solicitar informe](https://github.com/salchichongallo/misw4202-202414-arquitectura-agil/wiki/ASR3-%E2%80%90-Solicitar-informe)
-4. [ASR4 ‐ Tiempo de Respuesta de Llamadas](Tiempo-Respuesta-Llamadas)
+4. [ASR4 ‐ Tiempo de Respuesta de Llamadas](ASR4-Tiempo-Respuesta-Llamadas)
 5. [ASR5 ‐ Generación de Reportes de Actividad](Generacion-Reportes-Actividad)
 6. [ASR6 ‐ Autenticación Segura](Autenticacion-Segura)
 
