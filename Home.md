@@ -12,4 +12,4 @@ Haga clic sobre una de las historias a continuación para conocer su detalle:
 7. [ASR7 - Procesamiento automático de PQRs](https://github.com/salchichongallo/misw4202-202414-arquitectura-agil/wiki/ASR7-%E2%80%90-Procesamiento-autom%C3%A1tico-de-PQRs)
 8. [ASR8 - Búsqueda rápida de audios y videos de llamadas](https://github.com/salchichongallo/misw4202-202414-arquitectura-agil/wiki/ASR8-%E2%80%90-B%C3%BAsqueda-r%C3%A1pida-de-audios-y-videos-de-llamadas)
 9. [ASR9 - Interacción con el ChatBot](https://github.com/salchichongallo/misw4202-202414-arquitectura-agil/wiki/ASR9-%E2%80%90-Interacci%C3%B3n-con-el-ChatBot)
-10. [ASR10 - Actualización de datos personales](https://google.com)
+10. [ASR10 - Actualización de datos personales](https://github.com/salchichongallo/misw4202-202414-arquitectura-agil/wiki/ASR10-%E2%80%90-Actualizaci%C3%B3n-de-datos-personales)
