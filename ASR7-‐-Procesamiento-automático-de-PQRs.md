@@ -5,8 +5,8 @@
 
 **Dado que** el sistema está en operación con recepción de PQRs,
 
-**Quiero** procese los correos electrónicos de forma automática,
+**Quiero** procesar los correos electrónicos de forma automática,
 
-**Para** garantizar que el sistema procese las solicitudes de manera eficiente y minimizar la intervención humana,
+**Para** garantizar que el sistema procese las solicitudes minimizando intervenciones humanas,
 
 **Esto debe suceder** en menos de 0.5 segundos por solicitud.
